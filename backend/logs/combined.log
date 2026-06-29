@@ -1,0 +1,32 @@
+2026-04-01 23:41:10 [[32minfo[39m]: ✅ MongoDB connected
+2026-04-01 23:41:10 [[32minfo[39m]: 🚀 Server running on http://localhost:5000
+2026-04-01 23:52:11 [[32minfo[39m]: ✅ MongoDB connected
+2026-04-01 23:52:11 [[32minfo[39m]: 🚀 Server running on http://localhost:5000
+2026-04-01 23:52:32 [[32minfo[39m]: ✅ MongoDB connected
+2026-04-01 23:52:32 [[32minfo[39m]: 🚀 Server running on http://localhost:5000
+2026-04-03 18:32:31 [[32minfo[39m]: ✅ MongoDB connected
+2026-04-03 18:32:31 [[32minfo[39m]: 🚀 Server running on http://localhost:5000
+2026-04-03 18:49:17 [[32minfo[39m]: New user registered: pradeepragu353@gmail.com
+2026-04-03 18:49:17 [[32minfo[39m]: ::ffff:192.168.0.103 - - [03/Apr/2026:13:19:17 +0000] "POST /api/auth/register HTTP/1.1" 201 424 "-" "okhttp/4.12.0"
+2026-04-03 18:49:17 [[32minfo[39m]: ::ffff:192.168.0.103 - - [03/Apr/2026:13:19:17 +0000] "GET /api/study/latest-plan HTTP/1.1" 200 4 "-" "okhttp/4.12.0"
+2026-04-03 18:49:17 [[32minfo[39m]: ::ffff:192.168.0.103 - - [03/Apr/2026:13:19:17 +0000] "GET /api/performance HTTP/1.1" 200 162 "-" "okhttp/4.12.0"
+2026-04-03 18:49:30 [[32minfo[39m]: ::ffff:192.168.0.103 - - [03/Apr/2026:13:19:30 +0000] "GET /api/performance HTTP/1.1" 304 - "-" "okhttp/4.12.0"
+2026-04-03 18:49:30 [[32minfo[39m]: ::ffff:192.168.0.103 - - [03/Apr/2026:13:19:30 +0000] "GET /api/performance/weak-topics HTTP/1.1" 200 2 "-" "okhttp/4.12.0"
+2026-04-03 18:49:30 [[32minfo[39m]: ::ffff:192.168.0.103 - - [03/Apr/2026:13:19:30 +0000] "GET /api/performance/suggestions HTTP/1.1" 200 2 "-" "okhttp/4.12.0"
+2026-04-03 19:44:45 [[32minfo[39m]: ✅ MongoDB connected
+2026-04-03 19:44:45 [[32minfo[39m]: 🚀 Server running on http://localhost:5000
+2026-04-03 20:05:13 [[32minfo[39m]: ✅ MongoDB connected
+2026-04-03 20:05:13 [[32minfo[39m]: 🚀 Server running on http://localhost:5000
+2026-04-03 20:05:48 [[32minfo[39m]: ::ffff:192.168.0.103 - - [03/Apr/2026:14:35:48 +0000] "GET /api/performance HTTP/1.1" 304 - "-" "okhttp/4.12.0"
+2026-04-03 20:05:48 [[32minfo[39m]: ::ffff:192.168.0.103 - - [03/Apr/2026:14:35:48 +0000] "GET /api/study/latest-plan HTTP/1.1" 304 - "-" "okhttp/4.12.0"
+2026-04-03 20:05:55 [[32minfo[39m]: ::ffff:192.168.0.103 - - [03/Apr/2026:14:35:55 +0000] "GET /api/performance HTTP/1.1" 304 - "-" "okhttp/4.12.0"
+2026-04-03 20:05:55 [[32minfo[39m]: ::ffff:192.168.0.103 - - [03/Apr/2026:14:35:55 +0000] "GET /api/performance/weak-topics HTTP/1.1" 304 - "-" "okhttp/4.12.0"
+2026-04-03 20:05:57 [[32minfo[39m]: ::ffff:192.168.0.103 - - [03/Apr/2026:14:35:57 +0000] "GET /api/performance/suggestions HTTP/1.1" 304 - "-" "okhttp/4.12.0"
+2026-04-03 20:37:10 [[32minfo[39m]: ✅ MongoDB connected
+2026-04-03 20:37:10 [[32minfo[39m]: 🚀 Server running on http://localhost:5000
+2026-04-08 09:07:07 [[32minfo[39m]: ✅ MongoDB connected
+2026-04-08 09:07:07 [[32minfo[39m]: 🚀 Server running on http://localhost:5000
+2026-04-08 10:14:16 [[32minfo[39m]: ✅ MongoDB connected
+2026-04-08 10:14:16 [[32minfo[39m]: 🚀 Server running on http://localhost:5000
+2026-04-08 10:31:20 [[32minfo[39m]: ✅ MongoDB connected
+2026-04-08 10:31:20 [[32minfo[39m]: 🚀 Server running on http://localhost:5000
